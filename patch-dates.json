@@ -75,7 +75,11 @@
             { "version": 3.1, "phaseOne": "2026-07-29", "phaseTwo": "2026-08-19" },
             { "version": 3.2, "phaseOne": "2026-09-09", "phaseTwo": "2026-09-30" },
             { "version": 3.3, "phaseOne": "2026-10-21", "phaseTwo": "2026-11-11" },
-            { "version": 3.4, "phaseOne": "2026-12-02", "phaseTwo": "2027-01-01" }
+            { "version": 3.4, "phaseOne": "2026-12-02", "phaseTwo": "2027-01-01" },
+            { "version": 3.5, "phaseOne": "2027-01-22", "phaseTwo": "2027-02-12" },
+            { "version": 3.6, "phaseOne": "2027-03-05", "phaseTwo": "2027-03-26" },
+            { "version": 3.7, "phaseOne": "2027-04-16", "phaseTwo": "2027-05-07" },
+            { "version": 3.8, "phaseOne": "2027-05-28", "phaseTwo": "2027-06-18" }
         ]
     },
     {
